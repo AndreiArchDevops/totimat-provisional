@@ -1,0 +1,1441 @@
+{
+  "schema_version": "totimat-products-v1",
+  "products": [
+    {
+      "id": "PROD-0DAB81098C",
+      "sku": "TOT-0DAB8109",
+      "name": "Monstruo verde con flores de colores",
+      "description": "Monstruo verde con flores de colores. Una creación de TOTIMAT en la que predominan rojo, rosa, amarillo. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Criaturas fantásticas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-0DAB8109-1.webp",
+      "gallery": [
+        "media/TOT-0DAB8109-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-0F125A4334",
+      "sku": "TOT-0F125A43",
+      "name": "Pulpo reversible amarillo",
+      "description": "Pulpo reversible en tono amarillo, con rostro expresivo y tentáculos redondeados. Una figura compacta y colorida; tamaño, materiales y disponibilidad deben ser confirmados.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Criaturas fantásticas",
+      "collections": [
+        "Criaturas fantásticas"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-0F125A43-1.webp",
+      "gallery": [
+        "media/TOT-0F125A43-1.webp",
+        "media/TOT-0F125A43-2.webp",
+        "media/TOT-0F125A43-3.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-106F9E0461",
+      "sku": "TOT-106F9E04",
+      "name": "Armadillo tejido",
+      "description": "Afiche de armadillo tejido. La imagen muestra una pieza o escena en tonos marrón, turquesa; clasificación visual: publicidad.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales fantásticos",
+      "collections": [
+        "Arte para llevar",
+        "Criaturas fantásticas",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-106F9E04-1.webp",
+      "gallery": [
+        "media/TOT-106F9E04-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-120FAAB25C",
+      "sku": "TOT-120FAAB2",
+      "name": "Armadillo tejido",
+      "description": "Armadillo tejid.  Predominan tonos naranja, negro, amarillo.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Criaturas fantásticas",
+      "collections": [
+        "Criaturas fantásticas"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-120FAAB2-1.webp",
+      "gallery": [
+        "media/TOT-120FAAB2-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-1589D83DCF",
+      "sku": "TOT-1589D83D",
+      "name": "Conejo Decorativo",
+      "description": "Conejo Decorativo . Una creación de TOTIMAT en la que predominan naranja, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-1589D83D-1.webp",
+      "gallery": [
+        "media/TOT-1589D83D-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-193E8E09BA",
+      "sku": "TOT-193E8E09",
+      "name": "El Principito con zorro",
+      "description": "El Principito con zorro. Una creación de TOTIMAT en la que predominan naranja, rosa, amarillo. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-193E8E09-1.webp",
+      "gallery": [
+        "media/TOT-193E8E09-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-1ACBBB5EFF",
+      "sku": "TOT-1ACBBB5E",
+      "name": "Bolso bordado con correa multicolor",
+      "description": "Bolso bordado con correa multicolor. Una creación de TOTIMAT en la que predominan naranja, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-1ACBBB5E-1.webp",
+      "gallery": [
+        "media/TOT-1ACBBB5E-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-1EA591969F",
+      "sku": "TOT-1EA59196",
+      "name": "Monederos bordados multicolor",
+      "description": "Colección de cuatro estuches o monederos rectangulares con cierre, decorados con composiciones florales, lineales y figuras multicolor. El texto original confirma que se ofrecieron como billeteras con dos compartimientos con cremallera.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-1EA59196-1.webp",
+      "gallery": [
+        "media/TOT-1EA59196-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-20D5FAE226",
+      "sku": "TOT-20D5FAE2",
+      "name": "Billetera organizadora morada con bolsillos",
+      "description": "Billetera organizadora morada con bolsillos. Una creación de TOTIMAT en la que predominan rosa, morado, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-20D5FAE2-1.webp",
+      "gallery": [
+        "media/TOT-20D5FAE2-1.webp",
+        "media/TOT-20D5FAE2-2.webp",
+        "media/TOT-20D5FAE2-3.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-224C2DB830",
+      "sku": "TOT-224C2DB8",
+      "name": "Dragón alado multicolor",
+      "description": "Figura tridimensional de dragón con cuerpo naranja, zonas moradas, alas amplias y pequeños cuernos. La postura y el contraste de colores permiten reconocer claramente un personaje fantástico.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Criaturas fantásticas",
+      "collections": [
+        "Arte para llevar",
+        "Criaturas fantásticas",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-224C2DB8-1.webp",
+      "gallery": [
+        "media/TOT-224C2DB8-1.webp",
+        "media/TOT-224C2DB8-2.webp",
+        "media/TOT-224C2DB8-3.webp",
+        "media/TOT-224C2DB8-4.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-25F1F63EDE",
+      "sku": "TOT-25F1F63E",
+      "name": "Dragones tejidos",
+      "description": "Dragones tejidos. Una creación de TOTIMAT en la que predominan naranja, amarillo, verde. Sus detalles y combinación de color le dan una identidad propia.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-25F1F63E-1.webp",
+      "gallery": [
+        "media/TOT-25F1F63E-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-260F01177D",
+      "sku": "TOT-260F0117",
+      "name": "Estrella blanca sonriente",
+      "description": "Estrella blanca sonriente. Una creación de TOTIMAT en la que predominan rosa, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-260F0117-1.webp",
+      "gallery": [
+        "media/TOT-260F0117-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-28961BFB7F",
+      "sku": "TOT-28961BFB",
+      "name": "Bolso bordado con motivo circular",
+      "description": "Bolso bordado con motivo circular. Una creación de TOTIMAT en la que predominan naranja, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-28961BFB-1.webp",
+      "gallery": [
+        "media/TOT-28961BFB-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-2956A88D07",
+      "sku": "TOT-2956A88D",
+      "name": "Muñeca de cabello blanco y vestido gris",
+      "description": "Muñeca de cabello blanco y vestido gris. Una creación de TOTIMAT en la que predominan gris, rosa. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-2956A88D-1.webp",
+      "gallery": [
+        "media/TOT-2956A88D-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-35ADAF7585",
+      "sku": "TOT-35ADAF75",
+      "name": "Camiseta negra bordada con corazones",
+      "description": "Camiseta negra bordada con corazones. Una creación de TOTIMAT en la que predominan gris, negro, naranja. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-35ADAF75-1.webp",
+      "gallery": [
+        "media/TOT-35ADAF75-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-38012371DD",
+      "sku": "TOT-38012371",
+      "name": "Conejo tejido con zanahoria",
+      "description": "Conejo tejido con zanahoria. Una creación de TOTIMAT en la que predominan naranja, amarillo, verde. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-38012371-1.webp",
+      "gallery": [
+        "media/TOT-38012371-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-3B904140C2",
+      "sku": "TOT-3B904140",
+      "name": "Muñeca Pachamama Tejida \"Semilla de Vida\" ",
+      "description": "Hay piezas que transmiten calma desde el primer instante, y esta muñeca tejida a mano es una de ellas. Con su expresión serena de ojos cerrados, su melena multicolor en tonos cálidos y lilas, y las manos juntas sosteniendo un pequeño brote verde, representa la ternura, la renovación y la paz de lo hecho con el alma. Cada puntada refleja dedicación y detalle, desde su vestido rosado con relieves y flores tejidas hasta el cuidado acabado de cada hebra.\n\nDetalles del diseño: Figura tejida a crochet con cabello en trenzas o rizos de colores, rostro en tono cálido con rasgos bordados y un pequeño brote verde sostenido entre las manos.\n\nEstilo: Artesanal, cálido y lleno de simbolismo, ideal para dar un toque acogedor y especial a cualquier espacio.\n\nIdeal para: Regalos con significado, acompañar momentos de calma o decorar rincones personales y de trabajo.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-3B904140-1.webp",
+      "gallery": [
+        "media/TOT-3B904140-1.webp",
+        "media/TOT-3B904140-2.webp",
+        "media/TOT-3B904140-3.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-3D7650FFBC",
+      "sku": "TOT-3D7650FF",
+      "name": "Alebrije tejido multicolor",
+      "description": "Perro tejido multicolor. Una creación de TOTIMAT en la que predominan azul, rosa, amarillo. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-3D7650FF-1.webp",
+      "gallery": [
+        "media/TOT-3D7650FF-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-41A2E0A4F0",
+      "sku": "TOT-41A2E0A4",
+      "name": "Muñeca con falda verde y zapatos rosados",
+      "description": "Muñeca con falda verde y zapatos rosados. Una creación de TOTIMAT en la que predominan rojo, azul, naranja. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-41A2E0A4-1.webp",
+      "gallery": [
+        "media/TOT-41A2E0A4-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-4645959E88",
+      "sku": "TOT-4645959E",
+      "name": "Muñeca con vestido negro, verde y rojo",
+      "description": "Muñeca con vestido negro, verde y rojo. Una creación de TOTIMAT en la que predominan gris, negro, amarillo. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-4645959E-1.webp",
+      "gallery": [
+        "media/TOT-4645959E-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-47C433CA8A",
+      "sku": "TOT-47C433CA",
+      "name": "Muñeca Pachamama tejida",
+      "description": "Muñeca Pachamama tejida. Una creación de TOTIMAT en la que predominan rosa, turquesa, beige. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-47C433CA-1.webp",
+      "gallery": [
+        "media/TOT-47C433CA-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-4A5A7CDC2A",
+      "sku": "TOT-4A5A7CDC",
+      "name": "Llaveros de donas de colores",
+      "description": "Llaveros de donas de colores. Una creación de TOTIMAT en la que predominan gris, rosa, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Regalos personalizados",
+      "subcategory": "Llaveros",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-4A5A7CDC-1.webp",
+      "gallery": [
+        "media/TOT-4A5A7CDC-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-4B3A9899BF",
+      "sku": "TOT-4B3A9899",
+      "name": "Chal arcoíris",
+      "description": "Chal de franjas pastel que combina rosado, amarillo, lila y gris. Su formato envolvente crea un accesorio versátil para complementar distintos atuendos. El precio histórico no se considera vigente.",
+      "category": "Moda y accesorios",
+      "subcategory": "Collares y chales",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-4B3A9899-1.webp",
+      "gallery": [
+        "media/TOT-4B3A9899-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-4CD6A17EAC",
+      "sku": "TOT-4CD6A17E",
+      "name": "Bolso negro bordado con mapa de Colombia",
+      "description": "Bolso negro bordado con mapa de Colombia. Una creación de TOTIMAT en la que predominan negro, naranja, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-4CD6A17E-1.webp",
+      "gallery": [
+        "media/TOT-4CD6A17E-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-4D8D537308",
+      "sku": "TOT-4D8D5373",
+      "name": "Frutas y vegetales tejidos",
+      "description": "Frutas y vegetales tejidos. Una creación de TOTIMAT en la que predominan multicolor. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-4D8D5373-1.webp",
+      "gallery": [
+        "media/TOT-4D8D5373-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-560F607AAC",
+      "sku": "TOT-560F607A",
+      "name": "Nacimiento tejido a mano: el alma de la Navidad en cada puntada",
+      "description": "Este nacimiento tejido a crochet nació de horas de calma, paciencia y oficio, donde cada punto cuenta una historia de cariño y dedicación.   \nimage_bc029f.png\n+ 1\n\nSan José, María y el Niño Jesús cobran vida con una ternura única: el gorro rojo y la túnica verde esmeralda con bordes dorados, la suavidad rosa del manto de María y el delicado arrullo dorado que envuelve al Niño. Ninguna máquina puede replicar la calidez de una hebra ajustada a mano ni la expresión serena que surge cuando el arte se hace con el alma.   \nimage_bc029f.png\n+ 1\n\nLo que hace especial esta pieza\n100 % hecho a mano: Cada figura está tejida punto a punto con dedicación artesanal, convirtiendo cada set en una creación única y irrepetible.\n\nDetalles llenos de ternura: Contrastes de color armónicos, bordes cuidados y pequeñas facciones bordadas que transmiten cercanía y paz.\n\nListo para acompañar tus momentos: Ideal para darle un toque cálido y auténtico a tu hogar en Navidad o para regalar un detalle con verdadero significado.\n\nLleva a tu casa una pieza hecha sin prisas, pensada para quedarse en la memoria familiar año tras año.",
+      "category": "Hogar y decoración",
+      "subcategory": "Decoración de temporada",
+      "collections": [
+        "Navidad"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-560F607A-1.webp",
+      "gallery": [
+        "media/TOT-560F607A-1.webp",
+        "media/TOT-560F607A-2.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-61BB8EC6A2",
+      "sku": "TOT-61BB8EC6",
+      "name": "Llavero de cono de helado rosado",
+      "description": "Llavero de cono de helado rosado. Una creación de TOTIMAT en la que predominan rojo, rosa. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Regalos personalizados",
+      "subcategory": "Llaveros",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-61BB8EC6-1.webp",
+      "gallery": [
+        "media/TOT-61BB8EC6-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-67EF5449C8",
+      "sku": "TOT-67EF5449",
+      "name": "Cojín tejido con animales",
+      "description": "Cojín tejido con animales. Una creación de TOTIMAT en la que predominan verde, beige, marrón. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-67EF5449-1.webp",
+      "gallery": [
+        "media/TOT-67EF5449-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-682644247B",
+      "sku": "TOT-68264424",
+      "name": "Composición de accesorios tejidos",
+      "description": "Composición de accesorios tejidos. Una creación de TOTIMAT en la que predominan verde, rosa, azul. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-68264424-1.webp",
+      "gallery": [
+        "media/TOT-68264424-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-6D8B94D143",
+      "sku": "TOT-6D8B94D1",
+      "name": "Pesebre Tejido \"Tradición con Alma\" – Edición Completa (5 piezas)",
+      "description": "Lleva a tu hogar un nacimiento artesanal que se convertirá en el tesoro favorito de cada diciembre. Este pesebre tejido a mano destaca por sus detalles cuidadosamente elaborados: desde la textura rizada de la ovejita y las ternuras del burrito, hasta las túnicas y expresiones serenas de José, María y el Niño Jesús. Una obra artesanal pensada para durar generaciones y llenar tus espacios de calidez y significado.\n\nIncluye: José, María, el Niño Jesús en pesebre, burrito y oveja.\n\nMateriales: Tejido 100 % a mano con hilos seleccionados de textura suave, relleno hipoalergénico y detalles bordados con dedicación.\n\nIdeal para: El centro de tu decoración navideña o un regalo inolvidable hecho con el corazón.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Navidad"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-6D8B94D1-1.webp",
+      "gallery": [
+        "media/TOT-6D8B94D1-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-6DD271404D",
+      "sku": "TOT-6DD27140",
+      "name": "Bolso bordado con motivo circular",
+      "description": "Bolso bordado con motivo circular. Una creación de TOTIMAT en la que predominan naranja, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-6DD27140-1.webp",
+      "gallery": [
+        "media/TOT-6DD27140-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-6ED19939B1",
+      "sku": "TOT-6ED19939",
+      "name": "Camiseta negra bordada con corazones",
+      "description": "Camiseta negra bordada con corazones. Una creación de TOTIMAT en la que predominan negro, gris, naranja. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-6ED19939-1.webp",
+      "gallery": [
+        "media/TOT-6ED19939-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-70B862CFC8",
+      "sku": "TOT-70B862CF",
+      "name": "Muñeca gato con bufanda",
+      "description": "Muñeca gato con bufanda. Una creación de TOTIMAT en la que predominan morado, beige, rosa. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar",
+        "Criaturas fantásticas",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-70B862CF-1.webp",
+      "gallery": [
+        "media/TOT-70B862CF-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-716164AC0C",
+      "sku": "TOT-716164AC",
+      "name": "Bolso gris con correa trenzada",
+      "description": "Bolso gris con correa trenzada. Una creación de TOTIMAT en la que predominan naranja, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-716164AC-1.webp",
+      "gallery": [
+        "media/TOT-716164AC-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-7484E1D5E0",
+      "sku": "TOT-7484E1D5",
+      "name": "Colección de monederos bordados",
+      "description": "Colección de monederos bordados. Una creación de TOTIMAT en la que predominan naranja, rojo, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-7484E1D5-1.webp",
+      "gallery": [
+        "media/TOT-7484E1D5-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-75A7FF8F4B",
+      "sku": "TOT-75A7FF8F",
+      "name": "Conejo Verde",
+      "description": "Conejo creativo con lápices. Una creación de TOTIMAT en la que predominan turquesa, verde, rosa. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-75A7FF8F-1.webp",
+      "gallery": [
+        "media/TOT-75A7FF8F-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-7620769161",
+      "sku": "TOT-76207691",
+      "name": "Osito de Hilo y Luz con bufanda",
+      "description": "Muñeca gato con bufanda. Una creación de TOTIMAT en la que predominan rosa, naranja, gris. Sus detalles y combinación de color le dan una identidad propia.",
+      "category": "Regalos personalizados",
+      "subcategory": "Detalles personalizados",
+      "collections": [
+        "Arte para llevar",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-76207691-1.webp",
+      "gallery": [
+        "media/TOT-76207691-1.webp",
+        "media/TOT-76207691-2.webp",
+        "media/TOT-76207691-3.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-76AA0D5C48",
+      "sku": "TOT-76AA0D5C",
+      "name": "Muñeca pequeña con vestido azul",
+      "description": "Muñeca pequeña con vestido azul. Una creación de TOTIMAT en la que predominan gris, rojo, turquesa. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-76AA0D5C-1.webp",
+      "gallery": [
+        "media/TOT-76AA0D5C-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-7B2FACEA24",
+      "sku": "TOT-7B2FACEA",
+      "name": "Árbol decorativo calado",
+      "description": "Árbol decorativo calado. Una creación de TOTIMAT en la que predominan naranja, gris, negro. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-7B2FACEA-1.webp",
+      "gallery": [
+        "media/TOT-7B2FACEA-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-8467B55338",
+      "sku": "TOT-8467B553",
+      "name": "Armadillo morado y gris",
+      "description": "Armadillo morado y gris. Una creación de TOTIMAT en la que predominan naranja, rosa, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar",
+        "Criaturas fantásticas"
+      ],
+      "price_cop": null,
+      "availability": "agotado",
+      "main_image": "media/TOT-8467B553-1.webp",
+      "gallery": [
+        "media/TOT-8467B553-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-850040BACC",
+      "sku": "TOT-850040BA",
+      "name": "Monederos bordados de colores",
+      "description": "Monederos bordados de colores. Una creación de TOTIMAT en la que predominan fucsia, rojo, verde. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-850040BA-1.webp",
+      "gallery": [
+        "media/TOT-850040BA-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-8855B3D2CC",
+      "sku": "TOT-8855B3D2",
+      "name": "Bolso gris con correa trenzada",
+      "description": "Bolso gris con correa trenzada. Una creación de TOTIMAT en la que predominan naranja, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-8855B3D2-1.webp",
+      "gallery": [
+        "media/TOT-8855B3D2-1.webp",
+        "media/TOT-8855B3D2-2.webp",
+        "media/TOT-8855B3D2-3.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-89286D3739",
+      "sku": "TOT-89286D37",
+      "name": "Perezoso tejido con bufanda",
+      "description": "Perezoso tejido con bufanda. Una creación de TOTIMAT en la que predominan gris, beige, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar",
+        "Criaturas fantásticas",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-89286D37-1.webp",
+      "gallery": [
+        "media/TOT-89286D37-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-9431BCA905",
+      "sku": "TOT-9431BCA9",
+      "name": "Muñeca de vestido turquesa",
+      "description": "Muñeca de vestido turquesa. Una creación de TOTIMAT en la que predominan gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-9431BCA9-1.webp",
+      "gallery": [
+        "media/TOT-9431BCA9-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-9704F325AC",
+      "sku": "TOT-9704F325",
+      "name": "Colección de Dragones",
+      "description": "Dragones para llevar.. Predominan tonos naranja, amarillo, gris. ",
+      "category": "Muñecos y personajes",
+      "subcategory": "Criaturas fantásticas",
+      "collections": [
+        "Criaturas fantásticas"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-9704F325-1.webp",
+      "gallery": [
+        "media/TOT-9704F325-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-9F75CD1B5D",
+      "sku": "TOT-9F75CD1B",
+      "name": "Armadillo morado y gris",
+      "description": "Armadillo morado y gris. Una creación de TOTIMAT en la que predominan naranja, rosa, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-9F75CD1B-1.webp",
+      "gallery": [
+        "media/TOT-9F75CD1B-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-9FC50D03E2",
+      "sku": "TOT-9FC50D03",
+      "name": "Muñeca de camiseta roja y pantalón azul",
+      "description": "Muñeca de camiseta roja y pantalón azul. Una creación de TOTIMAT en la que predominan morado, azul, rosa. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-9FC50D03-1.webp",
+      "gallery": [
+        "media/TOT-9FC50D03-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-A2B3C0ADBD",
+      "sku": "TOT-A2B3C0AD",
+      "name": "Llavero tejido por la paz",
+      "description": "Llavero tejido por la paz. Una creación de TOTIMAT en la que predominan azul, amarillo, verde. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Regalos personalizados",
+      "subcategory": "Llaveros",
+      "collections": [
+        "Arte para llevar",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-A2B3C0AD-1.webp",
+      "gallery": [
+        "media/TOT-A2B3C0AD-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-A75717F7CB",
+      "sku": "TOT-A75717F7",
+      "name": "Perro rosado de orejas largas",
+      "description": "Perro rosado de orejas largas. Una creación de TOTIMAT en la que predominan rojo, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-A75717F7-1.webp",
+      "gallery": [
+        "media/TOT-A75717F7-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-A8072D0B46",
+      "sku": "TOT-A8072D0B",
+      "name": "Muñeco verde de cabello azul",
+      "description": "Muñeco verde de cabello azul. Una creación de TOTIMAT en la que predominan gris, turquesa, verde. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Muñecas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-A8072D0B-1.webp",
+      "gallery": [
+        "media/TOT-A8072D0B-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-AF72C1B4AD",
+      "sku": "TOT-AF72C1B4",
+      "name": "Dragón tejido de colores",
+      "description": "Dragón tejido de colores. Una creación de TOTIMAT en la que predominan naranja, morado, amarillo. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Criaturas fantásticas",
+      "collections": [
+        "Arte para llevar",
+        "Criaturas fantásticas",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-AF72C1B4-1.webp",
+      "gallery": [
+        "media/TOT-AF72C1B4-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-AFE7251C7B",
+      "sku": "TOT-AFE7251C",
+      "name": "Figura decorativa africana pintada",
+      "description": "Figura decorativa africana pintada. Una creación de TOTIMAT en la que predominan rojo, gris, naranja. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-AFE7251C-1.webp",
+      "gallery": [
+        "media/TOT-AFE7251C-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-B2E6FCD854",
+      "sku": "TOT-B2E6FCD8",
+      "name": "Cuello tejido a rayas pastel",
+      "description": "Cuello tejido a rayas pastel. Una creación de TOTIMAT en la que predominan rojo, naranja, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-B2E6FCD8-1.webp",
+      "gallery": [
+        "media/TOT-B2E6FCD8-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-B3441F7AEB",
+      "sku": "TOT-B3441F7A",
+      "name": "Muñeco de cabello negro con camiseta blanca",
+      "description": "Muñeco de cabello negro con camiseta blanca. Una creación de TOTIMAT en la que predominan rosa, amarillo, verde. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-B3441F7A-1.webp",
+      "gallery": [
+        "media/TOT-B3441F7A-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-B3805EA054",
+      "sku": "TOT-B3805EA0",
+      "name": "Virgen tejida con bebé",
+      "description": "Virgen tejida con bebé. Una creación de TOTIMAT en la que predominan beige, azul, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-B3805EA0-1.webp",
+      "gallery": [
+        "media/TOT-B3805EA0-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-BC60C8E785",
+      "sku": "TOT-BC60C8E7",
+      "name": "Perezoso tejido con bufanda",
+      "description": "Perezoso tejido con bufanda. Una creación de TOTIMAT en la que predominan naranja, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-BC60C8E7-1.webp",
+      "gallery": [
+        "media/TOT-BC60C8E7-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-BCB979F208",
+      "sku": "TOT-BCB979F2",
+      "name": "Monederos bordados de colores",
+      "description": "Monederos bordados de colores. Una creación de TOTIMAT en la que predominan negro, naranja, rosa. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-BCB979F2-1.webp",
+      "gallery": [
+        "media/TOT-BCB979F2-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-BE99B5D0A5",
+      "sku": "TOT-BE99B5D0",
+      "name": "Conejo amarillo con orejas rosadas",
+      "description": "Conejo amarillo con orejas rosadas. Una creación de TOTIMAT en la que predominan rojo, rosa, amarillo. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-BE99B5D0-1.webp",
+      "gallery": [
+        "media/TOT-BE99B5D0-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-C20C0A764A",
+      "sku": "TOT-C20C0A76",
+      "name": "Muñeca Sparkie",
+      "description": "Muñeca Sparkie: tejida en crochet con colores vivos,",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-C20C0A76-1.webp",
+      "gallery": [
+        "media/TOT-C20C0A76-1.webp",
+        "media/TOT-C20C0A76-2.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-C6FC173877",
+      "sku": "TOT-C6FC1738",
+      "name": "Collar textil gris de múltiples vueltas",
+      "description": "Collar textil gris de múltiples vueltas. Una creación de TOTIMAT en la que predominan negro, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Collares y chales",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "agotado",
+      "main_image": "media/TOT-C6FC1738-1.webp",
+      "gallery": [
+        "media/TOT-C6FC1738-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-CD56FF4F82",
+      "sku": "TOT-CD56FF4F",
+      "name": "Rana juguetes hechos a mano",
+      "description": "Afiche de juguetes hechos a mano. La imagen muestra una pieza o escena en tonos marrón, verde, rojo; clasificación visual: publicidad.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-CD56FF4F-1.webp",
+      "gallery": [
+        "media/TOT-CD56FF4F-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-D3D651FCC7",
+      "sku": "TOT-D3D651FC",
+      "name": "Dragones tejidos",
+      "description": "Dragones tejidos. Una creación de TOTIMAT en la que predominan azul, amarillo, rojo. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Figuras decorativas",
+      "collections": [
+        "Arte para llevar",
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-D3D651FC-1.webp",
+      "gallery": [
+        "media/TOT-D3D651FC-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-D4CF5FACA0",
+      "sku": "TOT-D4CF5FAC",
+      "name": "Gato tejido multicolor",
+      "description": "Gato tejido multicolor. Una creación de TOTIMAT en la que predominan verde, azul, morado. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-D4CF5FAC-1.webp",
+      "gallery": [
+        "media/TOT-D4CF5FAC-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-D8C3B102E0",
+      "sku": "TOT-D8C3B102",
+      "name": "juguetes Totimat",
+      "description": "Afiche de juguetes Totimat. La imagen muestra una pieza o escena en tonos beige, turquesa, naranja; clasificación visual: publicidad.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-D8C3B102-1.webp",
+      "gallery": [
+        "media/TOT-D8C3B102-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-DA096D3F9C",
+      "sku": "TOT-DA096D3F",
+      "name": "Muñeca tejida con vestuario",
+      "description": "Muñeca tejida con vestuario. Una creación de TOTIMAT en la que predominan rosa, amarillo, beige. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-DA096D3F-1.webp",
+      "gallery": [
+        "media/TOT-DA096D3F-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-DEB63F4AD3",
+      "sku": "TOT-DEB63F4A",
+      "name": "Bolso tejido con detalle floral",
+      "description": "Bolso tejido de cuerpo gris, laterales verde oliva y bordes rosados. Presenta una solapa frontal y pequeños detalles que sugieren un rostro animal. No existe descripción individual verificable de Facebook.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-DEB63F4A-1.webp",
+      "gallery": [
+        "media/TOT-DEB63F4A-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-E0A5836A30",
+      "sku": "TOT-E0A5836A",
+      "name": "Bolso bordado con correa multicolor",
+      "description": "Bolso bordado con correa multicolor. Una creación de TOTIMAT en la que predominan naranja, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-E0A5836A-1.webp",
+      "gallery": [
+        "media/TOT-E0A5836A-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-E2A45E3A67",
+      "sku": "TOT-E2A45E3A",
+      "name": "Muñeca inspirada en personaje isleño",
+      "description": "Muñeca inspirada en personaje isleño. Una creación de TOTIMAT en la que predominan verde, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Personajes con historia"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-E2A45E3A-1.webp",
+      "gallery": [
+        "media/TOT-E2A45E3A-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-F1B4F4EC0A",
+      "sku": "TOT-F1B4F4EC",
+      "name": "Muñeca con chaqueta amarilla",
+      "description": "Muñeco con chaqueta amarilla. Una creación de TOTIMAT en la que predominan amarillo, gris, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-F1B4F4EC-1.webp",
+      "gallery": [
+        "media/TOT-F1B4F4EC-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-F4BA4FB945",
+      "sku": "TOT-F4BA4FB9",
+      "name": "Bolso negro bordado con mapa de Colombia",
+      "description": "Bolso negro bordado con mapa de Colombia. Una creación de TOTIMAT en la que predominan negro, naranja, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-F4BA4FB9-1.webp",
+      "gallery": [
+        "media/TOT-F4BA4FB9-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-F6EF0BF071",
+      "sku": "TOT-F6EF0BF0",
+      "name": "Muñeco de cabello corto y pantalón verde",
+      "description": "Muñeco de cabello corto y pantalón verde. Una creación de TOTIMAT en la que predominan gris, rojo, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "por_confirmar",
+      "main_image": "media/TOT-F6EF0BF0-1.webp",
+      "gallery": [
+        "media/TOT-F6EF0BF0-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-F762542026",
+      "sku": "TOT-F7625420",
+      "name": "Collar textil gris de múltiples vueltas",
+      "description": "Collar textil gris de múltiples vueltas. Una creación de TOTIMAT en la que predominan negro, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Moda y accesorios",
+      "subcategory": "Collares y chales",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-F7625420-1.webp",
+      "gallery": [
+        "media/TOT-F7625420-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-F96DA9902B",
+      "sku": "TOT-F96DA990",
+      "name": "Conejo creativo con lápices",
+      "description": "Conejo creativo con lápices. Una creación de TOTIMAT en la que predominan amarillo, naranja, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Animalitos artesanales",
+      "subcategory": "Animales silvestres",
+      "collections": [
+        "Arte para llevar",
+        "Criaturas fantásticas"
+      ],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-F96DA990-1.webp",
+      "gallery": [
+        "media/TOT-F96DA990-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-FFC8B733B3",
+      "sku": "TOT-FFC8B733",
+      "name": "Muñeca tejida con vestido amarillo",
+      "description": "Muñeca tejida con vestido amarillo. Una creación de TOTIMAT en la que predominan amarillo, verde, beige. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-FFC8B733-1.webp",
+      "gallery": [
+        "media/TOT-FFC8B733-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    }
+  ]
+}

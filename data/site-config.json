@@ -1,0 +1,52 @@
+{
+  "site": {
+    "name": "TOTIMAT",
+    "domain": "totimat.com",
+    "canonical_url": "https://totimat.com/",
+    "title": "TOTIMAT · Arte hecho a mano",
+    "description": "TOTIMAT: arte hecho a mano, historias hechas para ti."
+  },
+  "contact": {
+    "primary_email": "contacto@totimat.com",
+    "secondary_email": "rocio@totimat.com",
+    "show_secondary_email": false,
+    "whatsapp_display": "+57 301 265 3125",
+    "whatsapp_e164": "573012653125",
+    "phone": null,
+    "instagram": "https://www.instagram.com/creandocontotimat/",
+    "facebook": "https://www.facebook.com/RocioBaqueroCreaciones/",
+    "hours": null,
+    "attention_conditions": null
+  },
+  "coverage": {
+    "locations": [
+      {"name": "Bogotá D. C.", "department": "", "maps_url": "https://www.google.com/maps/search/?api=1&query=Bogot%C3%A1%2C%20Colombia"},
+      {"name": "Zipaquirá", "department": "Cundinamarca", "maps_url": "https://www.google.com/maps/search/?api=1&query=Zipaquir%C3%A1%2C%20Cundinamarca%2C%20Colombia"},
+      {"name": "Cogua", "department": "Cundinamarca", "maps_url": "https://www.google.com/maps/search/?api=1&query=Cogua%2C%20Cundinamarca%2C%20Colombia"},
+      {"name": "Junín", "department": "Cundinamarca", "maps_url": "https://www.google.com/maps/search/?api=1&query=Jun%C3%ADn%2C%20Cundinamarca%2C%20Colombia"}
+    ],
+    "meeting_note": "Atención regional y puntos de encuentro previa coordinación. No se publican direcciones particulares."
+  },
+  "partners": [
+    {
+      "name": "Aliado comercial en Sopó",
+      "municipality": "Sopó",
+      "department": "Cundinamarca",
+      "maps_url": "https://www.google.com/maps/search/?api=1&query=Sop%C3%B3%2C%20Cundinamarca%2C%20Colombia"
+    }
+  ],
+  "shipping": {
+    "national": true,
+    "international": true,
+    "note": "Envíos mediante cotización y confirmación previa. Tarifas y condiciones se conversan por WhatsApp."
+  },
+  "commerce": {
+    "publish_prices": false,
+    "price_label": "Consultar precio por WhatsApp"
+  },
+  "analytics": {
+    "enabled": false,
+    "measurement_id": null,
+    "consent_required": true
+  }
+}

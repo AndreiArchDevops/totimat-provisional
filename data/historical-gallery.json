@@ -1,0 +1,17 @@
+{
+  "schema_version": "totimat-historical-gallery-v1",
+  "entries": [
+    {"id":"ref-muneca","title":"Muñeca tejida","image":"assets/muneca.webp","category":"personajes","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-pulpo","title":"Pulpo amarillo","image":"assets/pulpo.webp","category":"animalitos","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-ballena","title":"Ballena azul","image":"assets/ballena.webp","category":"animalitos","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-elefante","title":"Elefante amarillo","image":"assets/elefante.webp","category":"animalitos","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-criaturas","title":"Animalitos de fantasía","image":"assets/criaturas.webp","category":"animalitos","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-conejo","title":"Conejito tejido","image":"assets/conejo.webp","category":"animalitos","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-gatos","title":"Pareja de personajes","image":"assets/gatos.webp","category":"personajes","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-zorrito","title":"Animalito con bufanda","image":"assets/zorrito.webp","category":"animalitos","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-bordados","title":"Bordados llenos de color","image":"assets/bordados.webp","category":"textil","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-bolso","title":"Bolso artesanal","image":"assets/bolso.webp","category":"textil","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-bolso-floral","title":"Bordado floral","image":"assets/bolso-floral.webp","category":"textil","status":"reference_only","source":"sitio_provisional"},
+    {"id":"ref-monedero","title":"Objeto textil decorativo","image":"assets/monedero.webp","category":"textil","status":"reference_only","source":"sitio_provisional"}
+  ]
+}
