@@ -2,6 +2,25 @@
   "schema_version": "totimat-products-v1",
   "products": [
     {
+      "id": "PROD-0B19CAE2A4",
+      "sku": "TOT-0B19CAE2",
+      "name": "Pantalla decorativa multicolor para lámpara",
+      "description": "Pantalla decorativa multicolor para lámpara. Una creación de TOTIMAT en la que predominan rojo, gris, blanco. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Hogar y decoración",
+      "subcategory": "Decoración de temporada",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-0B19CAE2-1.webp",
+      "gallery": [
+        "media/TOT-0B19CAE2-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
       "id": "PROD-0DAB81098C",
       "sku": "TOT-0DAB8109",
       "name": "Monstruo verde con flores de colores",
