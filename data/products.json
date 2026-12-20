@@ -2,6 +2,23 @@
   "schema_version": "totimat-products-v1",
   "products": [
     {
+      "id": "PROD-01A0B338C3",
+      "sku": "TOT-01A0B338",
+      "name": "Muñeca pelirroja con capa roja",
+      "description": "Muñeca pelirroja con capa roja. Una creación de TOTIMAT en la que predominan rosa, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [],
+      "price_cop": null,
+      "availability": "bajo_pedido",
+      "main_image": "media/TOT-01A0B338-1.webp",
+      "gallery": [
+        "media/TOT-01A0B338-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
       "id": "PROD-0B19CAE2A4",
       "sku": "TOT-0B19CAE2",
       "name": "Pantalla decorativa multicolor para lámpara",
