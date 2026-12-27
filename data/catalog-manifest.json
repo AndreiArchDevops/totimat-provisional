@@ -1,15 +1,15 @@
 {
   "schema_version": "totimat-catalog-content-v1",
-  "product_count": 76,
-  "media_count": 91,
-  "json_bytes_sha256": "4ddd85e174832440f04a9d59a69084ca004acc8e5be6f97720116dbdf0d54556",
-  "commercial_content_sha256": "ade8ab8bed8097d711aff2ef7fa056e42f39911fcdb2390ec8538c41d391a625",
-  "content_sha256": "ade8ab8bed8097d711aff2ef7fa056e42f39911fcdb2390ec8538c41d391a625",
+  "product_count": 78,
+  "media_count": 93,
+  "json_bytes_sha256": "0c784ba96f3947158b8ce6d0574cedb150c6670c557ba23e8ccdc3d837b7d9d4",
+  "commercial_content_sha256": "c842d9e6fd37de980d7f2788e6fb874420b9280a51bda3655f5ec9b7c159b7b9",
+  "content_sha256": "c842d9e6fd37de980d7f2788e6fb874420b9280a51bda3655f5ec9b7c159b7b9",
   "files": [
     {
       "path": "products.json",
-      "sha256": "4ddd85e174832440f04a9d59a69084ca004acc8e5be6f97720116dbdf0d54556",
-      "bytes": 59593
+      "sha256": "0c784ba96f3947158b8ce6d0574cedb150c6670c557ba23e8ccdc3d837b7d9d4",
+      "bytes": 61026
     },
     {
       "path": "media/TOT-01A0B338-1.webp",
@@ -207,6 +207,11 @@
       "bytes": 179824
     },
     {
+      "path": "media/TOT-66C8F57E-1.webp",
+      "sha256": "07ba99e7887c5fd8cd3ae59198766abfbcc93c9ac44ef04c21ec664bd71ffffa",
+      "bytes": 140232
+    },
+    {
       "path": "media/TOT-67EF5449-1.webp",
       "sha256": "70692132e606c198546255e960690c0fb5a38e06d02e4990e475a2cc8ffbeb8b",
       "bytes": 157720
@@ -230,6 +235,11 @@
       "path": "media/TOT-6ED19939-1.webp",
       "sha256": "d40dbb750549981c376a653601262f7a57d5fc5157257b55352d8fb6e44bebd9",
       "bytes": 134528
+    },
+    {
+      "path": "media/TOT-6F56AE22-1.webp",
+      "sha256": "b1f5962c9397815fa373db7d01cb2fcd5b700d7347cf6c38f54f9c4b958946c2",
+      "bytes": 377676
     },
     {
       "path": "media/TOT-70B862CF-1.webp",

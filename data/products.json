@@ -567,6 +567,25 @@
       "include_in_next_publish": true
     },
     {
+      "id": "PROD-66C8F57EE9",
+      "sku": "TOT-66C8F57E",
+      "name": "Muñeca con túnica rosada y velo oscuro",
+      "description": "Muñeca con túnica rosada y velo oscuro. Una creación de TOTIMAT en la que predominan negro, rojo, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "category": "Muñecos y personajes",
+      "subcategory": "Personajes",
+      "collections": [
+        "Navidad"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-66C8F57E-1.webp",
+      "gallery": [
+        "media/TOT-66C8F57E-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
       "id": "PROD-67EF5449C8",
       "sku": "TOT-67EF5449",
       "name": "Cojín tejido con animales",
@@ -657,6 +676,23 @@
       "main_image": "media/TOT-6ED19939-1.webp",
       "gallery": [
         "media/TOT-6ED19939-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-6F56AE2285",
+      "sku": "TOT-6F56AE22",
+      "name": "Monederos bordados de colores",
+      "description": "Colección de tres monederos o estuches rectangulares en tonos vino, rosado y crema. Cada pieza presenta bordados distintos, entre ellos flores, abejas, hongos y motivos vegetales.",
+      "category": "Moda y accesorios",
+      "subcategory": "Bolsos y monederos",
+      "collections": [],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-6F56AE22-1.webp",
+      "gallery": [
+        "media/TOT-6F56AE22-1.webp"
       ],
       "personalization": null,
       "include_in_next_publish": true
