@@ -4,16 +4,38 @@
     {
       "id": "PROD-01A0B338C3",
       "sku": "TOT-01A0B338",
-      "name": "Muñeca pelirroja con capa roja",
-      "description": "Muñeca pelirroja con capa roja. Una creación de TOTIMAT en la que predominan rosa, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "name": "Muñequita pelirroja con capa roja ❤️",
+      "description": "Una pequeña protagonista de cuento, tejida a crochet con mucho cariño. Su alegre cabellera de rizos rojizos, su vestido azul con delicadas florecitas y su capa roja hacen de ella una creación llena de ternura, color y fantasía. Sus detalles y combinación de colores, le dan una identidad propia\n\n🧶 Una creación artesanal de TOTIMAT.",
       "category": "Muñecos y personajes",
       "subcategory": "Personajes",
-      "collections": [],
+      "collections": [
+        "Arte para llevar",
+        "Personajes con historia"
+      ],
       "price_cop": null,
       "availability": "bajo_pedido",
       "main_image": "media/TOT-01A0B338-1.webp",
       "gallery": [
         "media/TOT-01A0B338-1.webp"
+      ],
+      "personalization": null,
+      "include_in_next_publish": true
+    },
+    {
+      "id": "PROD-0B19CAE2A4",
+      "sku": "TOT-0B19CAE2",
+      "name": "Pantalla artesanal multicolor para lámpara 🌈",
+      "description": "Una pieza decorativa llena de creatividad y color, elaborada artesanalmente con lana y diferentes texturas tejidas que crean una composición única. Su diseño alegre y original transforma cualquier espacio en un rincón lleno de personalidad, calidez y encanto.\n\n🧶 Una creación artesanal de TOTIMAT.",
+      "category": "Hogar y decoración",
+      "subcategory": "Decoración de temporada",
+      "collections": [
+        "Arte para llevar"
+      ],
+      "price_cop": null,
+      "availability": "disponible",
+      "main_image": "media/TOT-0B19CAE2-1.webp",
+      "gallery": [
+        "media/TOT-0B19CAE2-1.webp"
       ],
       "personalization": null,
       "include_in_next_publish": true
@@ -550,12 +572,14 @@
     {
       "id": "PROD-66C8F57EE9",
       "sku": "TOT-66C8F57E",
-      "name": "Muñeca con túnica rosada y velo oscuro",
-      "description": "Muñeca con túnica rosada y velo oscuro. Una creación de TOTIMAT en la que predominan negro, rojo, gris. Sus detalles y combinación de color le dan una identidad propia; materiales, medidas y disponibilidad están por confirmar.",
+      "name": "Virgen tejida en crochet 🙏❤️",
+      "description": "Una delicada representación de la Virgen, elaborada a crochet con mucho cariño y dedicación. Su expresión serena, su túnica coral y su manto azul con detalles amarillos transmiten ternura, paz y espiritualidad.\n\n🧶 Una creación artesanal de TOTIMAT, hecha con amor en cada puntada.",
       "category": "Muñecos y personajes",
       "subcategory": "Personajes",
       "collections": [
-        "Navidad"
+        "Arte para llevar",
+        "Navidad",
+        "Personajes con historia"
       ],
       "price_cop": null,
       "availability": "disponible",
