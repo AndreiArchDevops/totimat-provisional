@@ -84,8 +84,8 @@
     {
       "id": "PROD-106F9E0461",
       "sku": "TOT-106F9E04",
-      "name": "Armadillo tejido",
-      "description": "Afiche de armadillo tejido. La imagen muestra una pieza o escena en tonos marrón, turquesa; clasificación visual: publicidad.",
+      "name": "Armadillo multicolor tejido en crochet 🧶",
+      "description": "Una creación llena de color, ternura y originalidad. Su cuerpo alargado, sus pequeñas orejas naranjas y sus patitas redondeadas, combinados con alegres tonos turquesa, rojo y tierra, le dan una personalidad única. Un pequeño compañero artesanal que despierta sonrisas y encanto.\n\n❤️ Una creación hecha a mano por TOTIMAT.",
       "category": "Animalitos artesanales",
       "subcategory": "Animales fantásticos",
       "collections": [
@@ -98,25 +98,6 @@
       "main_image": "media/TOT-106F9E04-1.webp",
       "gallery": [
         "media/TOT-106F9E04-1.webp"
-      ],
-      "personalization": null,
-      "include_in_next_publish": true
-    },
-    {
-      "id": "PROD-120FAAB25C",
-      "sku": "TOT-120FAAB2",
-      "name": "Armadillo tejido",
-      "description": "Armadillo tejid.  Predominan tonos naranja, negro, amarillo.",
-      "category": "Muñecos y personajes",
-      "subcategory": "Criaturas fantásticas",
-      "collections": [
-        "Criaturas fantásticas"
-      ],
-      "price_cop": null,
-      "availability": "disponible",
-      "main_image": "media/TOT-120FAAB2-1.webp",
-      "gallery": [
-        "media/TOT-120FAAB2-1.webp"
       ],
       "personalization": null,
       "include_in_next_publish": true
